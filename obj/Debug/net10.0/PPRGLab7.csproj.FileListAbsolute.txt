@@ -1,0 +1,14 @@
+C:\Users\Janek\Desktop\infa\PPRGLab7\bin\Debug\net10.0\PPRGLab7.exe
+C:\Users\Janek\Desktop\infa\PPRGLab7\bin\Debug\net10.0\PPRGLab7.deps.json
+C:\Users\Janek\Desktop\infa\PPRGLab7\bin\Debug\net10.0\PPRGLab7.runtimeconfig.json
+C:\Users\Janek\Desktop\infa\PPRGLab7\bin\Debug\net10.0\PPRGLab7.dll
+C:\Users\Janek\Desktop\infa\PPRGLab7\bin\Debug\net10.0\PPRGLab7.pdb
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.AssemblyInfoInputs.cache
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.AssemblyInfo.cs
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.csproj.CoreCompileInputs.cache
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.dll
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\refint\PPRGLab7.dll
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.pdb
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\PPRGLab7.genruntimeconfig.cache
+C:\Users\Janek\Desktop\infa\PPRGLab7\obj\Debug\net10.0\ref\PPRGLab7.dll
