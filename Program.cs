@@ -93,31 +93,6 @@ void StrongestEnemy()
     }
 }
 
-// int[] tabela = {1 ,2, 3, 4, 5, 6, 7, 8, 9, 10};
-
-// void NajwyższaLiczba()
-// {
-//     int najwyższa = 0;
-//     for (int i = 0; i < tabela.Length; i++)
-//     {
-//         if (najwyższa == 0 || tabela[i] > najwyższa)
-//         {
-//             najwyższa = tabela[i];
-//         }
-//     }
-//     Console.WriteLine($"\nNajwyższa liczba w tablicy: {najwyższa}");
-// }
-
-// DisplayStatus();
-
-// Console.WriteLine($"\n{gracze[0].Name} spotyka {enemies[0].Name} i zadaje mu 10 obrażeń.");
-// enemies[0].TakeDamage(10);
-
-// Console.WriteLine($"\n{gracze[1].Name} został zaatakowany przez {enemies[1].Name} i otrzymuje 15 obrażeń.");
-// gracze[1].TakeDamage(15);
-
-
-// DisplayStatus();
 
 void AttackEnemy()
 {

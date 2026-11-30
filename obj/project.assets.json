@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Janek\\.nuget\\packages\\": {}
+    "C:\\Users\\s37536\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Janek\\Desktop\\infa\\PPRGLab7\\PPRGLab7.csproj",
+      "projectUniqueName": "Z:\\PPRG-Lab-7\\PPRGLab7.csproj",
       "projectName": "PPRGLab7",
-      "projectPath": "C:\\Users\\Janek\\Desktop\\infa\\PPRGLab7\\PPRGLab7.csproj",
-      "packagesPath": "C:\\Users\\Janek\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Janek\\Desktop\\infa\\PPRGLab7\\obj\\",
+      "projectPath": "Z:\\PPRG-Lab-7\\PPRGLab7.csproj",
+      "packagesPath": "C:\\Users\\s37536\\.nuget\\packages\\",
+      "outputPath": "Z:\\PPRG-Lab-7\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Janek\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\s37536\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"

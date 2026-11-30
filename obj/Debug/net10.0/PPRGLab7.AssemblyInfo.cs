@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PPRGLab7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d76eb59bc1597d70237a05171586b6f62c6bc411")]
 [assembly: System.Reflection.AssemblyProductAttribute("PPRGLab7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PPRGLab7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
